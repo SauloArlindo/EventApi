@@ -1,5 +1,6 @@
 package com.eventostec.api.domain.event;
 
+import java.util.Date;
 import java.util.UUID;
 
 import jakarta.persistence.Entity;
@@ -27,4 +28,5 @@ public class Events {
     private Boolean remote;
     private String img_url;
     private String event_url;
+    private Date date_event;    
 }
