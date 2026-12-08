@@ -24,7 +24,7 @@ public class Events {
     @GeneratedValue
     private UUID id;
     private String description;
-    private String date;
+    private String title;
     private Boolean remote;
     private String img_url;
     private String event_url;
