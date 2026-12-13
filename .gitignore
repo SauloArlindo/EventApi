@@ -31,3 +31,50 @@ build/
 
 ### VS Code ###
 .vscode/
+### Segredos e configuração local ###
+.env
+.env.*
+*.env
+application-local.properties
+application-local.yml
+application-dev.properties
+application-dev.yml
+application-secret*.properties
+application-secret*.yml
+*.pem
+*.key
+*.p12
+*.jks
+*.pfx
+
+### Banco de dados / dumps ###
+*.sql.bak
+*.dump
+*.backup
+*.sqlite
+*.sqlite3
+*.db
+*.mv.db
+*.trace.db
+
+### Logs ###
+*.log
+logs/
+
+### Arquivos de build / binários ###
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+### Sistema operacional ###
+.DS_Store
+Thumbs.db
+desktop.ini
+
+### Diversos ###
+*.tmp
+*.bak
+*.swp
+*~
