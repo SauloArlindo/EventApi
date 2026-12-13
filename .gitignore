@@ -41,6 +41,7 @@ application-dev.properties
 application-dev.yml
 application-secret*.properties
 application-secret*.yml
+src/main/resources/application.properties
 *.pem
 *.key
 *.p12
