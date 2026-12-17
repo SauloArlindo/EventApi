@@ -23,10 +23,12 @@ public class Events {
     @Id
     @GeneratedValue
     private UUID id;
-    private String description;
     private String title;
+    private String description;
     private Boolean remote;
     private String img_url;
     private String event_url;
     private Date date_event;    
+
+
 }

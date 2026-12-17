@@ -7,8 +7,8 @@ public record EventRequestDTO(
     String description,
     Long date_event,
     Boolean remote,
-    MultipartFile image,
-    String event_url
+    String event_url,
+    MultipartFile image
 ) {
 
 }
